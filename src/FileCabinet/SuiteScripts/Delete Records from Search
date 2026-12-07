@@ -1,0 +1,66 @@
+/**
+ * Module Description
+ * 
+ * Version    Date            Author           Remarks
+ * 1.00       21 Nov 2016     Hari
+ *
+ */
+
+function deleteRecords(){
+	var deleteSearch = nlapiGetContext().getSetting('SCRIPT', 'custscript_delete_search');
+
+	var list = nlapiSearchRecord(null, deleteSearch);
+	if (list.length >= 1000) {
+		list = getAllRowsFromList(null, deleteSearch) ;
+	}
+
+	for (var intPos = 0; intPos < list.length; intPos++)
+	{
+		if (nlapiGetContext().getRemainingUsage() < 100)
+		{
+	        nlapiScheduleScript(nlapiGetContext().getScriptId(), nlapiGetContext().getDeploymentId());
+	        return;
+		}
+
+		try
+		{
+			nlapiDeleteRecord(list[intPos].getRecordType(), list[intPos].getId());
+		}
+		catch(ex)
+		{
+			nlapiLogExecution('Debug', 'Checking', ex.toString());
+		}
+	}
+}
+
+function getAllRowsFromList(recType, searchId, filters, columns) {
+	if (searchId == null || searchId == '') {return null ;}
+
+	var retList = null;
+	var search = nlapiLoadSearch(recType, searchId);
+	if (filters != null && filters.length > 0)
+		search.addFilters(filters);
+	if (columns != null && columns.length > 0)
+		search.addColumns(columns);
+
+	var resultSet = search.runSearch();
+	var startPos = 0;
+	var endPos = 1000;
+	while (startPos <= 10000) {
+		var currList = resultSet.getResults(startPos, endPos);
+		if (currList == null || currList.length <= 0)
+			break;
+		if (retList == null) {
+			retList = currList;
+		} else {
+			retList = retList.concat(currList);
+		}
+		if (currList.length < 1000) {
+			break;
+		}
+		startPos += 1000;
+		endPos += 1000;
+	}
+
+	return retList;
+}

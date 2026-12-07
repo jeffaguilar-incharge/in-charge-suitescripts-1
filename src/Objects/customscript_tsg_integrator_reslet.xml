@@ -1,0 +1,26 @@
+<restlet scriptid="customscript_tsg_integrator_reslet">
+  <deletefunction></deletefunction>
+  <description></description>
+  <getfunction></getfunction>
+  <isinactive>F</isinactive>
+  <name>Base CSV Integrator RS</name>
+  <notifyadmins>F</notifyadmins>
+  <notifyemails></notifyemails>
+  <notifyowner>T</notifyowner>
+  <notifyuser>F</notifyuser>
+  <postfunction>tsg_integrator_reslet</postfunction>
+  <putfunction></putfunction>
+  <scriptfile>[/SuiteBundles/Bundle 77203/nsts_rl_integrator.js]</scriptfile>
+  <scriptdeployments>
+    <scriptdeployment scriptid="customdeploy_tsg_integrator_reslet">
+      <allemployees>T</allemployees>
+      <allpartners>F</allpartners>
+      <allroles>T</allroles>
+      <audslctrole>[scriptid=customrole_wm_employee_center]|[scriptid=customrole1120]|NETSUITE_SUPPORT_CENTER__BASIC|NETSUITE_SUPPORT_CENTER|ONLINE_FORM_USER</audslctrole>
+      <isdeployed>T</isdeployed>
+      <loglevel>DEBUG</loglevel>
+      <status>RELEASED</status>
+      <title>NSTS RESTLet Base Integrator</title>
+    </scriptdeployment>
+  </scriptdeployments>
+</restlet>

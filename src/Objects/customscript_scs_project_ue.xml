@@ -1,0 +1,35 @@
+<usereventscript scriptid="customscript_scs_project_ue">
+  <aftersubmitfunction>scsProjectUE.afterSubmit</aftersubmitfunction>
+  <beforeloadfunction></beforeloadfunction>
+  <beforesubmitfunction>scsProjectUE.beforeSubmit</beforesubmitfunction>
+  <description></description>
+  <isinactive>F</isinactive>
+  <name>SCS | Project UE</name>
+  <notifyadmins>F</notifyadmins>
+  <notifyemails></notifyemails>
+  <notifyowner>T</notifyowner>
+  <notifyuser>F</notifyuser>
+  <scriptfile>[/SuiteScripts/SCS Cloud/Project/scs-project-ue.js]</scriptfile>
+  <scriptdeployments>
+    <scriptdeployment scriptid="customdeploy_scs_project_ue">
+      <allemployees>F</allemployees>
+      <alllocalizationcontexts>T</alllocalizationcontexts>
+      <allpartners>F</allpartners>
+      <allroles>F</allroles>
+      <audslctrole>[scriptid=customrole1117]|[scriptid=customrole1103]|[scriptid=customrole1270]|[scriptid=customrole1104]|ADMINISTRATOR|[scriptid=customrole1307]|[scriptid=customrole1002]|DATA_WAREHOUSE_INTEGRATOR|[scriptid=customrole_ep_approver]|[scriptid=customrole_ep_configurator]|[scriptid=customrole_ep_processor]|[scriptid=customrole_nx_nextservice_admin]|[scriptid=customrole_nx_service_manager]|[scriptid=customrole_nx_system]|[scriptid=customrole_nx_service_technician]|[scriptid=customrole_ncfar]|FULL_ACCESS|[scriptid=customrole1094]|[scriptid=customrole1095]|[scriptid=customrole_wm_employee_center]|[scriptid=customrole1120]|[scriptid=customrole1309]|[scriptid=customrole1025_13]|[scriptid=customrole1147]|[scriptid=customrole1162]|[scriptid=customrole1139]|[scriptid=customrole1271]|[scriptid=customrole1026_18]|[scriptid=customrole1065_2]|[scriptid=customrole1146]|[scriptid=customrole1150_0]|[scriptid=customrole1306]|[scriptid=customrole1109]|[scriptid=customrole1031_8]|[scriptid=customrole1063_3]|[scriptid=customrole1157]|[scriptid=customrole1118]|[scriptid=customrole1304]|[scriptid=customrole1110]|[scriptid=customrole1149]|[scriptid=customrole1134]|[scriptid=customrole1102]|[scriptid=customrole1100]|[scriptid=customrole1096]|[scriptid=customrole1144]|[scriptid=customrole1124]|[scriptid=customrole1151]|[scriptid=customrole1049_5]|[scriptid=customrole1029_12]|[scriptid=customrole1123]|[scriptid=customrole1161]|[scriptid=customrole1125]|[scriptid=customrole1138]|[scriptid=customrole1140]|[scriptid=customrole1033_6]|[scriptid=customrole1059_2]|[scriptid=customrole1058_2]|[scriptid=customrole1165]|[scriptid=customrole1112]|[scriptid=customrole1030_9]|[scriptid=customrole1106]|[scriptid=customrole1054_8]|[scriptid=customrole1308]|[scriptid=customrole1163]|[scriptid=customrole1166]|[scriptid=customrole1305]|[scriptid=customrole1273]|[scriptid=customrole1148]|[scriptid=customrole1159]|NETSUITE_SUPPORT_CENTER__BASIC|NETSUITE_SUPPORT_CENTER|[scriptid=customrole_ns_ps_implementation_team]|[scriptid=customrole1001_3]|ONLINE_FORM_USER|[scriptid=customrole_esc_sales_publisher]|[scriptid=customrole_esc_sales_admin]|[scriptid=customrole_esc_sales_manager]|[scriptid=customrole_esc_sales_rep]|[appid=com.mfouruau.mmsdfmbow, scriptid=customrole_mmsdf_integrator]|[appid=com.mfouruau.mmsdfmbow, scriptid=customrole_mmsdf_user]|[scriptid=customrole_ns_taf_accountant]|[scriptid=customrole_ns_taf_cfo]</audslctrole>
+      <audsubsidiary>[ACCOUNT_SPECIFIC_VALUE]|[ACCOUNT_SPECIFIC_VALUE]|[ACCOUNT_SPECIFIC_VALUE]|[ACCOUNT_SPECIFIC_VALUE]|[ACCOUNT_SPECIFIC_VALUE]</audsubsidiary>
+      <eventtype></eventtype>
+      <executioncontext>ACTION|ADVANCEDREVREC|BANKCONNECTIVITY|BANKSTATEMENTPARSER|BUNDLEINSTALLATION|CLIENT|CONSOLRATEADJUSTOR|CSVIMPORT|CUSTOMGLLINES|CUSTOMMASSUPDATE|DATASETBUILDER|DEBUGGER|EMAILCAPTURE|FICONNECTIVITY|FIPARSER|MAPREDUCE|OCRPLUGIN|OTHER|PAYMENTGATEWAY|PAYMENTPOSTBACK|PLATFORMEXTENSION|PORTLET|PROMOTIONS|RECORDACTION|RESTLET|SCHEDULED|SDFINSTALLATION|SHIPPINGPARTNERS|SUITELET|TAXCALCULATION|USEREVENT|USERINTERFACE|WEBAPPLICATION|WEBSERVICES|WORKBOOKBUILDER|WORKFLOW</executioncontext>
+      <isdeployed>F</isdeployed>
+      <loglevel>DEBUG</loglevel>
+      <recordtype>JOB</recordtype>
+      <runasrole></runasrole>
+      <status>RELEASED</status>
+    </scriptdeployment>
+  </scriptdeployments>
+  <libraries>
+    <library>
+      <scriptfile>[/SuiteScripts/SCS Cloud/Library/scs-library.js]</scriptfile>
+    </library>
+  </libraries>
+</usereventscript>

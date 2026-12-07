@@ -1,0 +1,30 @@
+<scheduledscript scriptid="customscript_scs_inactivate_emp_ss">
+  <defaultfunction>scsInactivateEmployeesSS.init</defaultfunction>
+  <description></description>
+  <isinactive>F</isinactive>
+  <name>SCS | Inactivate Employees SS</name>
+  <notifyadmins>F</notifyadmins>
+  <notifyemails></notifyemails>
+  <notifyowner>T</notifyowner>
+  <scriptfile>[/SuiteScripts/SCS Cloud/Employee/scs-inactivate-employees-ss.js]</scriptfile>
+  <scriptdeployments>
+    <scriptdeployment scriptid="customdeploy_scs_inactivate_emp_ss">
+      <isdeployed>T</isdeployed>
+      <loglevel>DEBUG</loglevel>
+      <status>NOTSCHEDULED</status>
+      <title>SCS | Inactivate Employees SS</title>
+      <recurrence>
+        <single>
+          <repeat></repeat>
+          <startdate>2019-01-25</startdate>
+          <starttime>00:00:00Z</starttime>
+        </single>
+      </recurrence>
+    </scriptdeployment>
+  </scriptdeployments>
+  <libraries>
+    <library>
+      <scriptfile>[/SuiteScripts/SCS Cloud/Library/scs-library.js]</scriptfile>
+    </library>
+  </libraries>
+</scheduledscript>
